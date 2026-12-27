@@ -23,7 +23,7 @@ dev = [
     "ty>=0.0.83",
 ]
 laya = [
-    "laya==0.6.0",
+    "laya==0.7.0",
 ]
 
 [tool.uv.sources]
