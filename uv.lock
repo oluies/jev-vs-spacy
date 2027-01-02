@@ -920,7 +920,7 @@ dev = [
     { name = "ruff", specifier = ">=0.16.8" },
     { name = "ty", specifier = ">=0.0.83" },
 ]
-laya = [{ name = "laya", specifier = "==0.7.0" }]
+laya = [{ name = "laya", specifier = "==0.7.2" }]
 
 [[package]]
 name = "jinja2"
@@ -1132,7 +1132,7 @@ wheels = [
 
 [[package]]
 name = "laya"
-version = "0.7.0"
+version = "0.7.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "cryptography" },
@@ -1143,9 +1143,9 @@ dependencies = [
     { name = "transformers" },
     { name = "vegaml" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/10/fa/a8290b5880d9b7d5737af34386bad69ad1a8807fa2188a597f3256a6ac60/laya-0.7.0.tar.gz", hash = "sha256:d114005b961949e5202d4040a13db2340aa559cd3c7e38db7b13265cdcea6eeb", size = 2987600, upload-time = "2026-12-26T09:10:12.765Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/d0/b2/70a7571655e1bb8ee20749f7a4d477f3e891ad31cc6c2962a45655aaef1f/laya-0.7.2.tar.gz", hash = "sha256:e0ae94f33067233981ef4ed7dfa7133a28f286e0b5f01b8b11f9b621a2a94ab8", size = 2977253, upload-time = "2027-01-02T06:43:50.278Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/85/a5/223c066cad08b3809bf5261f57a6802b69bef7e511050ebf006831291153/laya-0.7.0-py3-none-any.whl", hash = "sha256:628fd1ff83de20ba7d280637707851790af96c7a280c542164c52eb0e86928f7", size = 1956120, upload-time = "2026-12-26T09:10:10.575Z" },
+    { url = "https://files.pythonhosted.org/packages/89/ee/2a79730d561e3be0d2aae166a8a4e691889f29da8cdc23881313d1f472bb/laya-0.7.2-py3-none-any.whl", hash = "sha256:cfbb8358bb21aa2da2529d92df372197b49dd1686c32710773ba9b937cc12540", size = 1946193, upload-time = "2027-01-02T06:43:48.703Z" },
 ]
 
 [[package]]
